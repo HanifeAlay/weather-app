@@ -1,0 +1,90 @@
+.week {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.week__title {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+  color: #0b1220;
+}
+
+.week__grid {
+  display: grid;
+   grid-template-columns: repeat(7, minmax(120px, 1fr));
+  gap: 10px;
+  overflow-x:auto;
+  padding-bottom:6px;
+}
+
+.dayCard{
+  height: 110px;               
+  border-radius: 14px;
+  background: rgba(255,255,255,0.85);
+  border: 1px solid rgba(15,60,138,0.12);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+  padding: 12px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  transition: transform .15s ease;
+}
+.dayCard:hover{
+  transform: translateY(-2px);
+}
+
+.dayCard__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.dayCard__day{
+  font-weight:700;
+  color:#0b1220;
+}
+
+.dayCard__icon {
+  font-size: 18px;
+}
+
+.dayCard__temps {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  align-items: baseline;
+  margin-bottom: 6px;
+}
+
+.dayCard__max{
+  font-size: 20px;
+  font-weight: 800;
+  color:#0f3c8a;
+}
+
+.dayCard__min{
+  font-size: 14px;
+  font-weight: 700;
+  color: rgba(11,18,32,0.6);
+}
+
+.dayCard__date{
+  font-size: 12px;
+  color: rgba(11,18,32,0.55);
+}
+
+/* Responsive: dar ekranda 7 yerine 2-3 sütun */
+@media (max-width: 900px) {
+  .week__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .week__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
